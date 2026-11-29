@@ -1,0 +1,22 @@
+[
+  {
+    "id": "vesper",
+    "name": "Vesper",
+    "description": "A study chessboard for serious games: full rules, clocks, analysis, and Stockfish.",
+    "url": "https://dougmiranda1216-debug.github.io/vesper/",
+    "alternateUrl": "https://beam-spring-wave-civic.grok.me/",
+    "alternateLabel": "Original grok.me build",
+    "image": "assets/vesper-card.jpg",
+    "icon": "assets/vesper-icon.png",
+    "tags": []
+  },
+  {
+    "id": "tape-measure",
+    "name": "Tape Measure",
+    "description": "Point your phone camera at a surface and tap two points for a length estimate.",
+    "url": "https://dougmiranda1216-debug.github.io/tape-measure/",
+    "image": "assets/tape-measure-card.jpg",
+    "icon": "assets/tape-measure-icon.svg",
+    "tags": ["Android Chrome / AR"]
+  }
+]

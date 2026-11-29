@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0f12">
+  <title>Doug the Computer Guy — Apps</title>
+  <meta name="description" content="Apps by Doug Miranda — web design and computer services in Grant County, New Mexico. Play Vesper chess or try the AR tape measure.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="fonts/fraunces-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#apps">Skip to apps</a>
+  <header class="site-header">
+    <div class="brand">
+      <img class="mark" src="icons/icon-192.png" width="48" height="48" alt="">
+      <div>
+        <p class="kicker">Doug Miranda</p>
+        <h1>Doug the Computer Guy <span class="apps-label">— Apps</span></h1>
+        <p class="lede">Web design &amp; computer services · Grant County, New Mexico</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro">A home for the apps I’m building. Open one below — more will show up here as they ship.</p>
+    <section id="apps" class="grid" aria-label="Apps"></section>
+    <p id="status" class="status" hidden></p>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Doug Miranda · Doug the Computer Guy · Grant County, NM</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

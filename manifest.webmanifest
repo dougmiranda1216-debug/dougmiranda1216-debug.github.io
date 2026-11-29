@@ -1,0 +1,15 @@
+{
+  "name": "Doug the Computer Guy — Apps",
+  "short_name": "Doug's Apps",
+  "description": "Apps by Doug Miranda — web design and computer services in Grant County, New Mexico.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e0f12",
+  "theme_color": "#0e0f12",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
